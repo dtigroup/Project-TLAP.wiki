@@ -14,3 +14,9 @@ Initial proposal:
 - An online wiki page providing information of transitional accommodations, list of organizations involved providing job readiness and employment services.
 - A process in place to be implemented at the prison to give initial briefing and reference to the above wiki page.
 
+Conclusion:
+
+A person after serving in the prison to complete the punishment of a crime, should be entitled to come back to the society to live an independent and normal life. Many times imprisonment leads to impact a person’s life much more than the years served. It’s just not just the social taboo, but people face lot of legal restrictions to live a normal life again and end up in situations of misery like homelessness.
+
+A lot of effort from city of Houston, local non-profits and religious organizations goes into supporting homeless population. Why there is almost no effort or focus been given to stop the one of the major source of the homelessness? There needs to be a process in place to fill this gap, the Project TLAP is aimed towards it.
+
